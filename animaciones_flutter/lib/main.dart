@@ -43,6 +43,20 @@ class HomeScreen extends StatelessWidget {
                 );
               },
             ),
+
+            const SizedBox(height: 20),
+
+            ElevatedButton(
+              child: const Text('Animación Explícita'),
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (_) => const ExplicitaAnimationExample(),
+                  ),
+                );
+              },
+            ),
           ],
         ),
       ),
